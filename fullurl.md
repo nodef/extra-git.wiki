@@ -1,4 +1,4 @@
-Get full URL of repository.
+Get full URL of repository. ([url])
 
 > Similar: [basename], [fullurl].
 
@@ -6,6 +6,10 @@ Get full URL of repository.
 
 ```bash
 $ egit fullurl <short url>
+# $VCS_PROTOCOL: default protocol [https:]
+# $VCS_HOST: default host name [github.com]
+# $VCS_USERNAME: default username [$GITHUB_USERNAME]
+# $VCS_EXTNAME: default extension name
 ```
 
 ```bash
@@ -25,5 +29,6 @@ $ egit fullurl https://github.com/nodef/extra-git
 <br>
 <br>
 
+[url]: https://github.com/nodef/extra-git/wiki/url
 [basename]: https://github.com/nodef/extra-git/wiki/basename
 [fullurl]: https://github.com/nodef/extra-git/wiki/fullurl

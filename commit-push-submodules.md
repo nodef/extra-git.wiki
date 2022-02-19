@@ -1,4 +1,4 @@
-Commit current changes and push all submodules.
+Commit current changes and push all submodules. ([cpush-submodules])
 
 > Alternatives: [commit-push], [commit-push-submobules].<br>
 > Similar: [add-submodule], [init-submobules], [commit-push-submobules], [amend-push-submobules].
@@ -7,6 +7,7 @@ Commit current changes and push all submodules.
 
 ```bash
 $ egit commit-push-submodules <message>
+# $GIT_COMMIT_PREFIX: prefix for commit messages
 ```
 
 ```bash
@@ -20,6 +21,7 @@ $ egit commit-push-submodules "updated wiki"
 <br>
 <br>
 
+[cpush-submodules]: https://github.com/nodef/extra-git/wiki/cpush-submodules
 [commit-push]: https://github.com/nodef/extra-git/wiki/commit-push
 [add-submodule]: https://github.com/nodef/extra-git/wiki/add-submodule
 [init-submobules]: https://github.com/nodef/extra-git/wiki/init-submobules

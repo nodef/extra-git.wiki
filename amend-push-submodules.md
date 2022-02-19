@@ -1,4 +1,4 @@
-Amend current changes and push all submodules.
+Amend current changes and push all submodules. ([apush-submodules])
 
 > Alternatives: [amend-push], [amend-push-submobules].<br>
 > Similar: [add-submodule], [init-submobules], [commit-push-submobules], [amend-push-submobules].
@@ -20,6 +20,7 @@ $ egit amend-push-submodules
 <br>
 <br>
 
+[apush-submodules]: https://github.com/nodef/extra-git/wiki/apush-submodules
 [amend-push]: https://github.com/nodef/extra-git/wiki/amend-push
 [add-submodule]: https://github.com/nodef/extra-git/wiki/add-submodule
 [init-submobules]: https://github.com/nodef/extra-git/wiki/init-submobules

@@ -1,4 +1,4 @@
-Get name of repository from URL.
+Get name of repository from URL. ([name])
 
 > Similar: [basename], [fullurl].
 
@@ -25,5 +25,6 @@ $ egit basename https://github.com/nodef/extra-git
 <br>
 <br>
 
+[name]: https://github.com/nodef/extra-git/wiki/name
 [basename]: https://github.com/nodef/extra-git/wiki/basename
 [fullurl]: https://github.com/nodef/extra-git/wiki/fullurl
