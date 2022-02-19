@@ -1,6 +1,6 @@
 Add submodule to repository.
 
-> Similar: [add-submodule], [init-submobules], [cpush-submobules], [apush-submobules].
+> Similar: [add-submodule], [init-submobules], [commit-push-submobules], [amend-push-submobules].
 
 <br>
 
@@ -22,5 +22,5 @@ $ egit add-submodule nodef/extra-git.wiki wiki
 
 [add-submodule]: https://github.com/nodef/extra-git/wiki/add-submodule
 [init-submobules]: https://github.com/nodef/extra-git/wiki/init-submobules
-[cpush-submobules]: https://github.com/nodef/extra-git/wiki/cpush-submobules
-[apush-submobules]: https://github.com/nodef/extra-git/wiki/apush-submobules
+[commit-push-submobules]: https://github.com/nodef/extra-git/wiki/commit-push-submobules
+[amend-push-submobules]: https://github.com/nodef/extra-git/wiki/amend-push-submobules
